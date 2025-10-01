@@ -1,7 +1,8 @@
 # Last Pencil 🎮
 
 ## Überblick
-Ein kleines Konsolen-Spiel in Java, bei dem zwei Spieler (John und Jack) abwechselnd Stifte vom Tisch nehmen.  
+Ein kleines Konsolen-Spiel in Java, entwickelt im Rahmen eines Projekts auf [Hyperskill](https://hyperskill.org/).  
+Zwei Spieler (John und Jack) nehmen abwechselnd Stifte vom Tisch.  
 Der Spieler, der den letzten Stift nimmt, verliert. Das Spiel enthält eine Bot-Logik für Jack.
 
 ## Tech-Stack
